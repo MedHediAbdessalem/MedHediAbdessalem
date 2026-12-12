@@ -87,13 +87,13 @@ React Navigation · Jotai · Objective-C · Gradle · i18next
 
 ![React, Next.js, Tailwind CSS, Framer Motion](./toolkit/web.svg)
 
-Zustand · React Flow · Monaco Editor
+Angular · Swing · Zustand · React Flow · Monaco Editor
 
 ### Backend & data
 
 ![TypeScript, NestJS, GraphQL, PostgreSQL](./toolkit/backend.svg)
 
-JavaScript · Node.js · PHP · Laravel · REST · Apollo · WebSockets · MongoDB · Mongoose · Drizzle ORM
+JavaScript · Java · Node.js · Express · PHP · Laravel · REST · Apollo · WebSockets · MongoDB · Mongoose · Drizzle ORM
 
 ### AWS & cloud services
 
