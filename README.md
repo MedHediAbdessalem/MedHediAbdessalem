@@ -38,9 +38,9 @@ I build features from the mobile interface through the API and database. My work
 
 ## Contribution history
 
-![4,868 authored commits across four codebases. 1,261 in 2025 and 3,607 in 2026 through November 18. The line chart shows the running total by month.](./contribution-history.svg)
+![5,148 authored commits across six codebases. 1,261 in 2025 and 3,887 in 2026 through December 12. The line chart shows the running total by month.](./contribution-history.svg)
 
-Each distinct commit I authored counts once, including commits on non-default branches. The total excludes merge commits and reflects the four codebases reviewed through November 18, 2026.
+Each distinct commit I authored counts once, including commits on non-default branches. The total excludes merge commits and reflects the six codebases reviewed through December 12, 2026.
 
 ## What I’ve built
 
