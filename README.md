@@ -4,6 +4,10 @@
 Mobile engineering · Payments · Trust &amp; safety · Cloud tooling</p>
 
 <p align="center">
+  <img src="./showcase/engineering-workspace.svg" width="960" alt="Animated engineering workspace connecting a code editor, mobile interface, API, and cloud infrastructure." />
+</p>
+
+<p align="center">
   <a href="#contribution-history">Contribution history</a> &nbsp;·&nbsp;
   <a href="#what-ive-built">What I’ve built</a> &nbsp;·&nbsp;
   <a href="#toolkit">Toolkit</a>
