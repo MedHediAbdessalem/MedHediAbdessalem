@@ -50,12 +50,14 @@ Each distinct commit I authored counts once, including commits on non-default br
 
 ### <img src="./accomplishments/payments.svg" width="24" height="24" alt="" /> &nbsp; Payments, e-wallets & billing
 
-- **Stripe payments** · Integrated Stripe PaymentSheet, webhooks, and Stripe Connect for payment confirmation, tips, transfers, organizer payouts, and refunds.
+- **Payment methods** · Implemented card payments and Apple Pay with Stripe PaymentSheet and built a flow for adding a new payment method.
+- **Stripe payments** · Integrated Stripe webhooks and Stripe Connect for payment confirmation, tips, transfers, organizer payouts, and refunds.
 - **E-wallets** · Built e-wallet workflows for balances, transaction history, linked bank accounts, IBAN/BIC details, verification documents, and held event funds. Connected mobile payment screens to backend billing and account status.
 - **Subscriptions & billing** · Implemented subscription tiers, usage limits, renewal discounts and plan changes, cancellation flows, and referral rewards. Worked on billing profiles, tax and commission data, and PDF and CSV records for subscriptions, tips, events, and referrals.
 
 ### <img src="./accomplishments/moderation.svg" width="24" height="24" alt="" /> &nbsp; AI moderation, verification & privacy
 
+- **Media validation** · Developed custom algorithms to screen uploaded media for explicit content and detect duplicate faces.
 - **NSFW detection** · Built NSFW detection and moderation workflows for avatars, banners, galleries, posts, and chat uploads. Adapted an NSFWJS classifier with TensorFlow.js and Sharp, integrated Claude for text and media checks, and worked with Amazon Rekognition, Google Cloud Vision, and Sightengine for image and face validation.
 - **Face verification & safety** · Implemented selfie and face checks, duplicate-face detection, blocked-media feedback, and safeguards for unsafe links, spam, and restricted contact details. Connected moderation outcomes to mobile upload and editing flows.
 - **Account security & consent** · Built account onboarding and recovery, Infobip SMS verification flows, JWT session refresh, private gallery permissions, and Android screenshot protection. Connected the Laravel admin dashboard to the API and mobile app for real-time terms updates, versioned consent, and acceptance records.
@@ -70,7 +72,9 @@ Each distinct commit I authored counts once, including commits on non-default br
 
 - **Event operations** · Built event discovery, invitations, ticketing and QR check-in, participant management, cancellation and refund flows, and post-event testimonials. Implemented organizer and moderator permissions and configurable release of private venue details.
 - **Location-based discovery** · Developed proximity-ranked search, saved filters, and location autocomplete for profiles, professional listings, and events. Worked on opt-in native location scheduling, permissions, and deep links.
-- **Mobile release delivery** · Maintained React Native features for Android and iOS, contributed native Kotlin and Objective-C code, and wired GitHub Actions and Gradle to build APKs and publish artifacts through a Laravel release API.
+- **iOS app development** · Built React Native features for iOS and contributed native Objective-C code.
+- **Responsive tablet layouts** · Adapted sign-in and profile setup screens to different phone and tablet sizes, adjusting form widths, spacing, and navigation controls.
+- **Android development & releases** · Maintained React Native features, contributed native Kotlin code, and wired GitHub Actions and Gradle to build APKs and publish artifacts through a Laravel release API.
 
 ### <img src="./accomplishments/cloud.svg" width="24" height="24" alt="" /> &nbsp; Cloud storage, architecture & developer tooling
 
